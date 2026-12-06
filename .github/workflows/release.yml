@@ -192,7 +192,6 @@ jobs:
           cp LICENSE-MIT LICENSE-APACHE packages/telar/
           version="$(jq -r .version packages/telar/package.json)"
           pnpm --dir packages/telar pack --out "$PWD/sdk/telar-sdk-$version.tgz"
-          npm publish --dry-run --access public "./sdk/telar-sdk-$version.tgz"
           (cd sdk && shasum -a 256 "telar-sdk-$version.tgz" > "telar-sdk-$version.tgz.sha256")
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
