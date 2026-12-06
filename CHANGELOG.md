@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.21.2](https://github.com/aitoroses/telar-release-rehearsal/compare/v0.21.1...v0.21.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **rehearsal:** a releasable change F for 0.21.2 ([3c09de7](https://github.com/aitoroses/telar-release-rehearsal/commit/3c09de745ec27cc226c6093cfa6b963de6aeedb0))
+
 ## [0.21.1](https://github.com/aitoroses/telar-release-rehearsal/compare/v0.21.0...v0.21.1) (2026-12-06)
 
 
