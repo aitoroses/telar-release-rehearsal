@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.22.0](https://github.com/aitoroses/telar-release-rehearsal/compare/v0.21.2...v0.22.0) (2026-12-12)
+
+
+### Features
+
+* **rehearsal:** X lands while release 0.21.2 is merged but not cut ([a176713](https://github.com/aitoroses/telar-release-rehearsal/commit/a176713b79369fa7c3e5a60184f81b953745097d))
+
 ## [0.21.2](https://github.com/aitoroses/telar-release-rehearsal/compare/v0.21.1...v0.21.2) (2026-12-06)
 
 
